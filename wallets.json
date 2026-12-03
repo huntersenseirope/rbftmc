@@ -1,0 +1,651 @@
+[
+  {
+    "address": "0xe07be4390e3478e12cb1124ed011e769a3366e16",
+    "label": "motiyawerey",
+    "score": 100.0,
+    "pnl_usd": 2745872.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 1396185.0,
+    "trades": 216,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818385+00:00"
+  },
+  {
+    "address": "0xdc5e4898fae6f88dc4825783196ecb8d02209ba9",
+    "label": "cryptoalbus",
+    "score": 100.0,
+    "pnl_usd": 2258265.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 1127218.0,
+    "trades": 258,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818400+00:00"
+  },
+  {
+    "address": "0xd4cf04bc9d7c80b49c6c30a633f7b9bd5370b4d6",
+    "label": "himgajria",
+    "score": 100.0,
+    "pnl_usd": 1020499.0,
+    "realized_pnl": 113845.8543250347,
+    "win_rate": 0.5,
+    "payoff_ratio": 81.39,
+    "volume_usd": 1252309.0,
+    "trades": 383,
+    "sources": [
+      "fomo",
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818405+00:00"
+  },
+  {
+    "address": "0x1bcc5f67cd17e13770f199fa03bc043b0cde1143",
+    "label": "ogle",
+    "score": 100.0,
+    "pnl_usd": 5189890.0,
+    "realized_pnl": 1583.6546716053897,
+    "win_rate": 0.4444444444444444,
+    "payoff_ratio": 1.54,
+    "volume_usd": 396312.0,
+    "trades": 585,
+    "sources": [
+      "fomo",
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818409+00:00"
+  },
+  {
+    "address": "0xdb5cb33ccaf4a5c7f509b2e80f0ee9ed67861942",
+    "label": "justtesting",
+    "score": 100.0,
+    "pnl_usd": 1308353.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 2062207.0,
+    "trades": 371,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "30d",
+      "7d"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818412+00:00"
+  },
+  {
+    "address": "0x551ee8420d4a1711e5f63eb47c532738940805c8",
+    "label": "bluntz_capital",
+    "score": 100.0,
+    "pnl_usd": 1265606.0,
+    "realized_pnl": 47126.14720703184,
+    "win_rate": 0.6071428571428571,
+    "payoff_ratio": 1.37,
+    "volume_usd": 10951458.0,
+    "trades": 536,
+    "sources": [
+      "fomo",
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818415+00:00"
+  },
+  {
+    "address": "0x8ab8c0843d9738885d6273dfe3de86c56eea364c",
+    "label": "remusofmars",
+    "score": 100.0,
+    "pnl_usd": 9383.501956948203,
+    "realized_pnl": 45744.390824514405,
+    "win_rate": 0.5517241379310345,
+    "payoff_ratio": 3.27,
+    "volume_usd": 402928.7807868997,
+    "trades": 275,
+    "sources": [
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818418+00:00"
+  },
+  {
+    "address": "0xce7263b5af8331c3baa620db93b44522d5982e35",
+    "label": "C1phervoyager",
+    "score": 92.65,
+    "pnl_usd": 4702.504757745942,
+    "realized_pnl": 87168.87412761153,
+    "win_rate": 0.4583333333333333,
+    "payoff_ratio": 7.85,
+    "volume_usd": 347054.6866030968,
+    "trades": 268,
+    "sources": [
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818420+00:00"
+  },
+  {
+    "address": "0xdfa06f8e659b75894691bd5726b571728ade835c",
+    "label": "mrfernando88",
+    "score": 89.69,
+    "pnl_usd": 1524921.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 484045.0,
+    "trades": 153,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818423+00:00"
+  },
+  {
+    "address": "0x2ed589426559024110e203a05a27efb49f4ed093",
+    "label": "FullPinkYak",
+    "score": 87.42,
+    "pnl_usd": 1567897.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 3382333.0,
+    "trades": 581,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "30d",
+      "7d"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818425+00:00"
+  },
+  {
+    "address": "0x4c3370a01146993bdff750f1609531ada6bc19c9",
+    "label": "achitaka",
+    "score": 87.16,
+    "pnl_usd": 1002923.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 1002420.0,
+    "trades": 154,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818427+00:00"
+  },
+  {
+    "address": "0x8e4f5d00a5f4d7877a0f66b98fdf9d40323bc52a",
+    "label": "brrrgrrrz",
+    "score": 87.08,
+    "pnl_usd": 9256.658150424504,
+    "realized_pnl": 9892.106657840834,
+    "win_rate": 0.75,
+    "payoff_ratio": 1.12,
+    "volume_usd": 1084746.5893158934,
+    "trades": 115,
+    "sources": [
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818430+00:00"
+  },
+  {
+    "address": "0x7dbfd9a93914eb9027b52c504be33cfbe4b380bc",
+    "label": "paidinfullintel",
+    "score": 84.54,
+    "pnl_usd": 894604.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 2013044.0,
+    "trades": 472,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "7d"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818433+00:00"
+  },
+  {
+    "address": "0xa283cace20c026ae761a5daed1796716129952f2",
+    "label": "artthatfucks",
+    "score": 83.9,
+    "pnl_usd": 1092464.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 593931.0,
+    "trades": 144,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818436+00:00"
+  },
+  {
+    "address": "0x33e2230066c8665c525b1b5a25f857e243086ac2",
+    "label": "TheDazzleNovak",
+    "score": 83.76,
+    "pnl_usd": 655490.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 567048.0,
+    "trades": 224,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818439+00:00"
+  },
+  {
+    "address": "0x9a093506732d49779dde1b7ff630d036ba335be7",
+    "label": "CryptoCurb",
+    "score": 83.68,
+    "pnl_usd": 897176.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 293193.0,
+    "trades": 504,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818441+00:00"
+  },
+  {
+    "address": "0x365a446a2c2f59428e5daebfa2bc23d0e4d8b289",
+    "label": "BertLuvv",
+    "score": 82.72,
+    "pnl_usd": 468774.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 806981.0,
+    "trades": 355,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818443+00:00"
+  },
+  {
+    "address": "0x14aa2a71dbb5ef87b81f92205e2699aa4aa65794",
+    "label": "frogmanhaha",
+    "score": 82.57,
+    "pnl_usd": 3823571.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 21913.0,
+    "trades": 328,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "30d",
+      "7d"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818446+00:00"
+  },
+  {
+    "address": "0xa4b67866cd6ee4246dd79787161bf18b5dd3518e",
+    "label": "corleonefnf",
+    "score": 81.63,
+    "pnl_usd": 318985.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 12497008.0,
+    "trades": 449,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818449+00:00"
+  },
+  {
+    "address": "0xca8ab66188924815df38cac43165ae8c220f1a4b",
+    "label": "ZdunkABC",
+    "score": 80.09,
+    "pnl_usd": 309744.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 1746357.0,
+    "trades": 242,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818452+00:00"
+  },
+  {
+    "address": "0xd4ba7169e9f89ffa94cbbb41b0df668eee25737d",
+    "label": "game_for_one",
+    "score": 79.74,
+    "pnl_usd": 3693.821805930578,
+    "realized_pnl": 14466.50860916272,
+    "win_rate": 0.8181818181818182,
+    "payoff_ratio": 2.74,
+    "volume_usd": 121782.19717316271,
+    "trades": 170,
+    "sources": [
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818454+00:00"
+  },
+  {
+    "address": "0xb5a0448d1ff740186ff625ff96a27ceabe85511e",
+    "label": "404flipped",
+    "score": 76.18,
+    "pnl_usd": 459498.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 826224.0,
+    "trades": 126,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818456+00:00"
+  },
+  {
+    "address": "0xaf0aade3250a1ea70a4fcfff15dce9f878e36cc0",
+    "label": "zakum",
+    "score": 75.92,
+    "pnl_usd": 1473991.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 139136.0,
+    "trades": 91,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818458+00:00"
+  },
+  {
+    "address": "0x4453d7a2f92898fc4bcc5b90330adf3dbb37209a",
+    "label": "0xElyy",
+    "score": 74.98,
+    "pnl_usd": 366960.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 1460639.0,
+    "trades": 495,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818460+00:00"
+  },
+  {
+    "address": "0xf7c0d9aee226b632a25b1c096d8c285ed20d55b1",
+    "label": "ResellCalendar",
+    "score": 72.14,
+    "pnl_usd": 1537.0432080578714,
+    "realized_pnl": 36395.096281826474,
+    "win_rate": 0.44,
+    "payoff_ratio": 5.98,
+    "volume_usd": 307117.17580512445,
+    "trades": 189,
+    "sources": [
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818463+00:00"
+  },
+  {
+    "address": "0x92a4b51c5728bd57d09dacb8343f9bce093c3343",
+    "label": "downhorrndously",
+    "score": 71.55,
+    "pnl_usd": 3305.1779860675097,
+    "realized_pnl": 2152.3889054601495,
+    "win_rate": 0.4,
+    "payoff_ratio": 1.91,
+    "volume_usd": 166426.1615673367,
+    "trades": 384,
+    "sources": [
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818465+00:00"
+  },
+  {
+    "address": "0x7df409d17856259c98427fcf41e454a09da40847",
+    "label": "Fren0x",
+    "score": 67.39,
+    "pnl_usd": 418126.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 618634.0,
+    "trades": 68,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818467+00:00"
+  },
+  {
+    "address": "0x1338a67b37aeaf796357d78501a0c3695c51c48e",
+    "label": "kv4rl",
+    "score": 65.91,
+    "pnl_usd": 316556.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 1422575.0,
+    "trades": 38,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818470+00:00"
+  },
+  {
+    "address": "0x07ae8de8deca364dd1489a23e61c03b911d85ad2",
+    "label": "xbtDLN",
+    "score": 63.04,
+    "pnl_usd": 295051.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 78470.0,
+    "trades": 119,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818472+00:00"
+  },
+  {
+    "address": "0x40e30a39ae74369f8ec897aee3357e096d7d9403",
+    "label": "3ethtomoon",
+    "score": 58.88,
+    "pnl_usd": 414181.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 178849.0,
+    "trades": 33,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818474+00:00"
+  },
+  {
+    "address": "0x33dcea75de7cde9aabbc76482b35964e600ae359",
+    "label": "TheOnlyOMP",
+    "score": 58.12,
+    "pnl_usd": 641637.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 64734.0,
+    "trades": 32,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818477+00:00"
+  },
+  {
+    "address": "0x44e4208f7806e009beff792f7c323ff1b359d308",
+    "label": "ultrapara",
+    "score": 55.97,
+    "pnl_usd": 285825.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 147159.0,
+    "trades": 42,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818479+00:00"
+  },
+  {
+    "address": "0x0d3b6fb8207bbfd6ec8c16728a7b34bc1fab3d71",
+    "label": "dylansdegens",
+    "score": 55.95,
+    "pnl_usd": 246.58372317095632,
+    "realized_pnl": 14661.448715516195,
+    "win_rate": 0.375,
+    "payoff_ratio": 2.62,
+    "volume_usd": 221929.52449210634,
+    "trades": 97,
+    "sources": [
+      "trenches"
+    ],
+    "windows": [
+      "30d",
+      "7d",
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818481+00:00"
+  },
+  {
+    "address": "0x8ab964f89946ec10014fd0af35d951d8a931ecf9",
+    "label": "iamchinese",
+    "score": 45.64,
+    "pnl_usd": 331226.0,
+    "realized_pnl": null,
+    "win_rate": null,
+    "payoff_ratio": null,
+    "volume_usd": 31840.0,
+    "trades": 5,
+    "sources": [
+      "fomo"
+    ],
+    "windows": [
+      "24h"
+    ],
+    "updated_at": "2026-09-07T01:27:21.818484+00:00"
+  }
+]

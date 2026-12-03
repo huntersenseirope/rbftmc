@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Environment & Secrets (NEVER COMMIT)
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.secret
+
+# Runtime data & caches
+data/
+__pycache__/
+contracts/out/
+contracts/cache/
+.venv/
+.pytest_cache/
+.DS_Store
+*.tmp
